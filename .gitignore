@@ -1,0 +1,34 @@
+# Ambiente
+venv/
+.venv/
+env/
+.env
+kaggle.json
+
+# Dados (HAM10000, baixar com download_data.py)
+data/
+
+# Pesos pré-treinados baixados automaticamente pelo ultralytics
+/yolov8n-cls.pt
+/yolo26n.pt
+
+# Pesos treinados: só os *_best e weights/best.pt são versionados
+checkpoints/yolo_yolov8n
+runs/**/weights/last.pt
+
+# Caches e artefatos
+__pycache__/
+*.py[cod]
+*.cache
+.ipynb_checkpoints/
+.pytest_cache/
+mlruns/
+wandb/
+*.log
+
+# Editor e SO
+.vscode/
+.idea/
+.DS_Store
+
+especificaçoes/
