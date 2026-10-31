@@ -12,9 +12,8 @@ data/
 /yolov8n-cls.pt
 /yolo26n.pt
 
-# Pesos treinados: só os *_best e weights/best.pt são versionados
+# Pesos treinados são versionados; ignora o symlink quebrado
 checkpoints/yolo_yolov8n
-runs/**/weights/last.pt
 
 # Caches e artefatos
 __pycache__/
